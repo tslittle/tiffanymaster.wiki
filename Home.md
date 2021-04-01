@@ -1,1 +1,1 @@
-How to add a deleted flag to a table: https://bugs.launchpad.net/evergreen/+bug/1713120
+.
